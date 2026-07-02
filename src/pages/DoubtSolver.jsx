@@ -1,8 +1,7 @@
 import { Brain, History, Loader2, SendHorizonal } from 'lucide-react';
 import { useState } from 'react';
 import SectionHeader from '../components/SectionHeader';
-import { generateAIResponse } from '../utils/ai';
-import { saveDoubtToBackend } from '../utils/api';
+import { generateAnswerFromBackend, saveDoubtToBackend } from '../utils/api';
 
 const subjects = ['Mathematics', 'Science', 'English', 'Computer Science', 'General Knowledge'];
 const languages = ['English', 'Hindi', 'Hinglish'];
@@ -18,7 +17,15 @@ export default function DoubtSolver({ doubtHistory, setDoubtHistory }) {
     event.preventDefault();
     if (!question.trim()) return;
     setLoading(true);
-    const response = await generateAIResponse({ question, subject, language });
+    let response = '';
+
+try {
+  response = await generateAnswerFromBackend({ question, subject, language });
+} catch (error) {
+  response = `Backend connection failed. Please try again.\n\nError: ${error.message}`;
+}
+
+setAnswer(response);
     setAnswer(response);
 
     const newDoubt = {
