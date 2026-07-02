@@ -1,0 +1,163 @@
+{
+  "doubts": [
+    {
+      "id": 1782994448892,
+      "question": "solve 4x+5=15 ",
+      "subject": "Computer Science",
+      "language": "English",
+      "answer": "Hello there! I'm EduSaathi. It's great you're asking questions. Solving for 'x' in equations is a super useful skill, not just in math but also in computer science when you're working with variables!\n\nLet's break down how to solve `4x + 5 = 15`.\n\n---\n\n### **Solving `4x + 5 = 15` Step-by-Step:**\n\nOur goal is to find out what number 'x' stands for. To do this, we need to get 'x' all by itself on one side of the equals sign (=).\n\n**Step 1: Get rid of the number added or subtracted to 'x'.**\nYou have `+ 5` with the `4x`. To make `+ 5` disappear, we do the opposite, which is `- 5`.\n*   Remember: Whatever you do to one side of the equals sign, you **must** do to the other side to keep the equation balanced, like a seesaw!\n\n    `4x + 5 - 5 = 15 - 5`\n    `4x + 0 = 10`\n    `4x = 10`\n\n**Step 2: Get rid of the number multiplying 'x'.**\nNow you have `4x = 10`. This means 'x' is being multiplied by 4 (`4 * x`). To make the `* 4` disappear, we do the opposite, which is dividing by 4 (`/ 4`).\n\n    `4x / 4 = 10 / 4`\n    `x = 10 / 4`\n\n**Step 3: Simplify your answer.**\nThe fraction `10/4` can be made simpler. Both 10 and 4 can be divided by 2.\n\n    `x = 5 / 2`\n\nYou can also write this as a decimal: `x = 2.5`\n\n**So, the answer is `x = 2.5` (or `x = 5/2`).**\n\n---\n\n### **One Example for You:**\n\nLet's try solving `3x - 2 = 10`\n\n1.  **Get rid of the number added/subtracted:**\n    We have `- 2`. The opposite is `+ 2`.\n    `3x - 2 + 2 = 10 + 2`\n    `3x = 12`\n\n2.  **Get rid of the number multiplying 'x':**\n    We have `3x` (3 multiplied by x). The opposite is dividing by 3.\n    `3x / 3 = 12 / 3`\n    `x = 4`\n\n**So, for this example, `x = 4`.**\n\n---\n\n### **Key Points to Remember:**\n\n*   **Your Goal:** Get `x` all by itself on one side of the equals sign.\n*   **Opposite Operations:** To remove a number, do the opposite math operation:\n    *   If you see `+`, use `-`.\n    *   If you see `-`, use `+`.\n    *   If you see `*` (multiplication, like `4x`), use `/` (division).\n    *   If you see `/` (division), use `*` (multiplication).\n*   **Keep it Balanced:** Whatever you do to one side of the equation, you **must** do to the other side!\n*   **Simplify:** Always make your answer as simple as possible (like `5/2` instead of `10/4`).\n\n---\n\n### **Practice Question for You:**\n\nTry to solve this one using the steps we learned:\n\n**Solve: `2x + 7 = 13`**\n\nTake your time, follow the steps, and don't worry if it takes a few tries. You're doing great!\n\nKeep up the fantastic work! Math is like a puzzle, and with practice, you'll become a master solver!",
+      "createdAt": "2/7/2026, 5:44:08 pm"
+    },
+    {
+      "id": 1782977929156,
+      "question": "solve 2x+5=15 step by step",
+      "subject": "Mathematics",
+      "language": "English",
+      "answer": "Hi there! I'm EduSaathi, ready to help you with your math question. No problem at all, we can solve `2x + 5 = 15` together, step by step!\n\nSolving equations like this is like a puzzle where you need to find the value of 'x'. Your goal is always to get 'x' all by itself on one side of the `=` sign.\n\n---\n\n### **Let's Solve: `2x + 5 = 15`**\n\nHere are the simple steps:\n\n**Step 1: Get rid of the number added or subtracted to 'x'.**\n*   In your equation, you have `+ 5` next to `2x`.\n*   To move `+ 5` away from `2x`, we do the **opposite** of adding 5, which is **subtracting 5**.\n*   **IMPORTANT:** Whatever you do to one side of the `=` sign, you *must* do to the other side to keep the equation balanced!\n\n    `2x + 5 = 15`\n    `2x + 5 - 5 = 15 - 5` (Subtract 5 from both sides)\n    `2x = 10` (Now, +5 and -5 cancel out on the left side, and 15 - 5 is 10)\n\n**Step 2: Get rid of the number multiplying 'x'.**\n*   Now you have `2x = 10`. This means `2 times x` equals `10`.\n*   To get 'x' by itself, we need to do the **opposite** of multiplying by 2, which is **dividing by 2**.\n*   Remember, do it to both sides!\n\n    `2x = 10`\n    `2x / 2 = 10 / 2` (Divide both sides by 2)\n    `x = 5` (Now, 2 divided by 2 is 1, leaving 'x', and 10 divided by 2 is 5)\n\n**So, the answer is `x = 5`!**\n\n---\n\n### **Let's Check Our Answer (Good Habit!)**\n\nYou can always check if your answer is correct by putting your 'x' value back into the original equation:\n\nOriginal equation: `2x + 5 = 15`\nSubstitute `x = 5`: `2(5) + 5 = 15`\nCalculate: `10 + 5 = 15`\n`15 = 15` (It matches! So, your answer is correct!)\n\n---\n\n### **Another Example for You!**\n\nLet's try solving `3x - 4 = 11`\n\n**Step 1: Get rid of the number added or subtracted.**\n*   We have `- 4`. The opposite is `+ 4`.\n    `3x - 4 = 11`\n    `3x - 4 + 4 = 11 + 4` (Add 4 to both sides)\n    `3x = 15`\n\n**Step 2: Get rid of the number multiplying 'x'.**\n*   We have `3x` (3 times x). The opposite is `divide by 3`.\n    `3x = 15`\n    `3x / 3 = 15 / 3` (Divide both sides by 3)\n    `x = 5`\n\n**Check:** `3(5) - 4 = 15 - 4 = 11`. It's correct!\n\n---\n\n### **Key Points to Remember:**\n\n*   **Balance is Key!** Whatever you do to one side of the `=` sign, you *must* do the exact same thing to the other side. Think of it like a seesaw – you need to keep it level!\n*   **Opposite Operations:**\n    *   To undo `+` (addition), use `-` (subtraction).\n    *   To undo `-` (subtraction), use `+` (addition).\n    *   To undo `x` (multiplication), use `/` (division).\n    *   To undo `/` (division), use `x` (multiplication).\n*   **Goal:** Your final aim is to always get `x = (a number)`.\n*   **Order of Operations (usually):** First, deal with adding/subtracting numbers away from 'x'. Then, deal with multiplying/dividing numbers away from 'x'.\n\n---\n\n### **Practice Question for You!**\n\nTry solving this one using the steps we learned:\n\n**`4x + 3 = 19`**\n\nTake your time, follow the steps, and you'll get it! You're doing great! Let me know if you want to check your answer or need more help.",
+      "createdAt": "2/7/2026, 1:08:49 pm"
+    },
+    {
+      "id": 1782977150573,
+      "question": "HTML full form",
+      "subject": "Computer Science",
+      "language": "English",
+      "answer": "Hello there! I'm EduSaathi, your learning friend. Don't worry, we'll learn about HTML together. It's simpler than it sounds!\n\n---\n\n### **HTML Full Form**\n\nThe full form of **HTML** is:\n**H**yper**T**ext **M**arkup **L**anguage\n\nLet's break that down step-by-step!\n\n---\n\n### **Step-by-Step Explanation**\n\n1.  **H - HyperText**\n    *   **What it means:** \"Hyper\" means *more than normal* or *going beyond*. \"Text\" is just words.\n    *   **Simple idea:** HyperText means text that has links to other text or pages. Think of it like a magical book where you can tap a word, and it instantly takes you to another page or even another book related to that word!\n    *   **In web pages:** When you click on a blue, underlined word on a website and it takes you to a new page, that's HyperText in action!\n\n2.  **M - Markup**\n    *   **What it means:** \"Markup\" means using special labels or tags to tell the computer how to display certain parts of your text.\n    *   **Simple idea:** Imagine you have a plain piece of paper with a story. If you want to show which words are titles, which are normal paragraphs, or which are important, you might use different pens or draw circles around them.\n    *   **In web pages:** HTML uses special little codes (called **tags**) to tell your web browser, \"Hey, this part should be a big title!\" or \"This part should be a normal paragraph.\" These tags don't show up on the page itself, but they guide the browser.\n\n3.  **L - Language**\n    *   **What it means:** A \"language\" is a system of words and rules that people (or computers) use to communicate.\n    *   **Simple idea:** Just like you use English or another language to talk to me, HTML is a language that web developers use to \"talk\" to web browsers (like Chrome or Firefox).\n    *   **In web pages:** You write instructions in HTML, and the web browser understands these instructions to build and show you a web page.\n\n**Putting it all together:**\nHTML is a special language that uses tags to mark up your text and create links (HyperText) so you can build the structure of web pages that can connect to other pages on the internet.\n\n---\n\n### **One Example**\n\nLet's look at a very simple HTML example:\n\n```html\n<h1>Welcome to My Page!</h1>\n<p>This is a paragraph of information.</p>\n```\n\n*   `<h1>`: This is an HTML **tag** for a \"Heading 1\". It tells the browser, \"Make the text inside me a very important, big title!\"\n*   `<p>`: This is an HTML **tag** for a \"Paragraph\". It tells the browser, \"Make the text inside me a regular paragraph.\"\n\nWhen a web browser reads this, it will show:\n\n# Welcome to My Page!\nThis is a paragraph of information.\n\n---\n\n### **Key Points**\n\n*   **Building Blocks:** HTML is the main \"building block\" or \"skeleton\" for almost all web pages you see online.\n*   **Tags:** It uses special `tags` (like `<p>` or `<h1>`) to give meaning and structure to your content.\n*   **Links:** HTML helps create \"HyperText\" which allows you to jump from one page to another using links.\n*   **Not for Style:** HTML is mostly about the structure and content (what's on the page), not how pretty it looks (that's usually done with CSS, which you might learn later!).\n\n---\n\n### **Practice Question**\n\nThe 'M' in HTML stands for **_________**. This part of HTML uses special labels called **_________** to tell the web browser how to display content.\n\n---\n\nYou're doing great! Keep asking questions. That's the best way to learn!",
+      "createdAt": "2/7/2026, 12:55:50 pm"
+    },
+    {
+      "id": 1782976437694,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "English",
+      "answer": "Hello there! That's a fantastic question, and I'm happy to help you learn about it! Let's find out who is known as the \"Iron Man of India.\"\n\n---\n\nHere's a simple explanation:\n\n**Step 1: The Answer**\nThe person known as the \"Iron Man of India\" is **Sardar Vallabhbhai Patel**.\n\n**Step 2: Why \"Iron Man\"?**\nHe earned this special name because of his very **strong will, determination, and courage**. Just like iron is a very strong metal, he was a very strong leader. He was known for his firm decisions and his ability to get very difficult tasks done.\n\n**Step 3: What he did (Simply put)**\nWhen India became free from British rule in 1947, there were many small kingdoms and states that were not part of the main country. Sardar Patel took on the huge and very difficult job of **bringing all these separate parts together to form one united India**. He travelled a lot and talked to many rulers, convincing them to join India. His efforts made India the united country it is today.\n\n---\n\n**Example:**\nImagine you have many small separate islands, and someone has the big job of building bridges to connect all of them so they become one big landmass. Sardar Vallabhbhai Patel did something similar for India. He was the one who built the \"bridges\" of unity to bring all the different princely states into one big nation.\n\n---\n\n**Key Points to Remember:**\n\n*   The \"Iron Man of India\" is **Sardar Vallabhbhai Patel**.\n*   He got this name because of his **strong will, determination, and leadership**.\n*   His most important achievement was **uniting all the small states into one country, India**, after independence in 1947.\n\n---\n\n**Practice Question:**\nWhat was the most important thing Sardar Vallabhbhai Patel did that earned him the title \"Iron Man of India\"?",
+      "createdAt": "2/7/2026, 12:43:57 pm"
+    },
+    {
+      "id": 1782973895787,
+      "question": "Who is known as the \"Iron Man of India\"?\n\n",
+      "subject": "General Knowledge",
+      "language": "English",
+      "answer": "Simple Answer (simple English)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\n\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 12:01:35 pm"
+    },
+    {
+      "id": 1782972585789,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "English",
+      "answer": "Simple Answer (simple English)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:39:45 am"
+    },
+    {
+      "id": 1782972345859,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "Hindi",
+      "answer": "Simple Answer (सरल हिंदी में)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:35:45 am"
+    },
+    {
+      "id": 1782972327450,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "Hindi",
+      "answer": "Simple Answer (सरल हिंदी में)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:35:27 am"
+    },
+    {
+      "id": 1782972278499,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "Hindi",
+      "answer": "Simple Answer (सरल हिंदी में)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:34:38 am"
+    },
+    {
+      "id": 1782972270775,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "English",
+      "answer": "Simple Answer (simple English)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:34:30 am"
+    },
+    {
+      "id": 1782972252895,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "Hinglish",
+      "answer": "Simple Answer (simple Hinglish mein)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:34:12 am"
+    },
+    {
+      "id": 1782972249398,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "Hinglish",
+      "answer": "Simple Answer (simple Hinglish mein)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:34:09 am"
+    },
+    {
+      "id": 1782972234561,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "Mathematics",
+      "language": "Hinglish",
+      "answer": "Simple Answer (simple Hinglish mein)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nMaths questions become easy when you identify the formula, write given values, and solve step by step.\n\nExample:\nFor percentage: Percentage = (Part / Total) × 100. If marks are 45 out of 60, percentage = 75%.\n\nKey Points:\n- Write the formula first\n- Substitute values carefully\n- Check final unit or answer\n\nPractice Question:\nFind 30% of 250.",
+      "createdAt": "2/7/2026, 11:33:54 am"
+    },
+    {
+      "id": 1782971557871,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "Hinglish",
+      "answer": "Simple Answer (simple Hinglish mein)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:22:37 am"
+    },
+    {
+      "id": 1782971530364,
+      "question": "Who is known as the \"Iron Man of India\"?",
+      "subject": "General Knowledge",
+      "language": "Hinglish",
+      "answer": "Simple Answer (simple Hinglish mein)\n\nQuestion: Who is known as the \"Iron Man of India\"?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:22:10 am"
+    },
+    {
+      "id": 1782971048459,
+      "question": "What is photosynthesis?",
+      "subject": "General Knowledge",
+      "language": "Hinglish",
+      "answer": "Simple Answer (simple Hinglish mein)\n\nQuestion: What is photosynthesis?\n\nSimple Explanation:\nGeneral Knowledge improves when you connect facts with daily life, current affairs, and basic awareness.\n\nExample:\nISRO stands for Indian Space Research Organisation, which works on India’s space missions.\n\nKey Points:\n- Read small facts daily\n- Revise often\n- Connect facts with examples\n\nPractice Question:\nWrite 5 current affairs points from this week.",
+      "createdAt": "2/7/2026, 11:14:08 am"
+    }
+  ],
+  "quizScores": [
+    {
+      "id": 1782996002686,
+      "subject": "Mathematics",
+      "score": 1,
+      "total": 1,
+      "completedAt": "2/7/2026, 6:10:02 pm"
+    },
+    {
+      "id": 1782978099600,
+      "subject": "Computer Science",
+      "score": 2,
+      "total": 3,
+      "completedAt": "2/7/2026, 1:11:39 pm"
+    },
+    {
+      "id": 1782976725989,
+      "subject": "Mathematics",
+      "score": 1,
+      "total": 3,
+      "completedAt": "2/7/2026, 12:48:45 pm"
+    },
+    {
+      "id": 1782976712822,
+      "subject": "Mathematics",
+      "score": 0,
+      "total": 3,
+      "completedAt": "2/7/2026, 12:48:32 pm"
+    }
+  ],
+  "profiles": []
+}
